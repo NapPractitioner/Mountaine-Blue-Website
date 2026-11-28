@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Mountaine</title>
+<meta name="description" content="Get help with the Mountaine app.">
+<style>
+  :root { --bg:#f7f9fb; --card:#fff; --text:#1d2733; --muted:#5b6876; --accent:#1f5f9e; --line:#e3e8ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f151c; --card:#161e27; --text:#e6ecf2; --muted:#9aa8b6; --accent:#7fb3e6; --line:#26313d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  header { padding:48px 20px 8px; text-align:center; }
+  header .brand { font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-size:14px; }
+  header h1 { margin:6px 0 4px; font-size:34px; }
+  header p { margin:0; color:var(--muted); }
+  main { max-width:760px; margin:24px auto 48px; padding:28px 32px; background:var(--card);
+    border:1px solid var(--line); border-radius:14px; }
+  .contact { text-align:center; padding:8px 0 20px; border-bottom:1px solid var(--line); }
+  .button { display:inline-block; margin-top:8px; padding:12px 22px; border-radius:10px;
+    background:var(--accent); color:#fff; text-decoration:none; font-weight:600; }
+  @media (prefers-color-scheme: dark) { .button { color:#0f151c; } }
+  h2 { font-size:21px; margin:28px 0 10px; }
+  details { border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin:10px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p, details ol { margin:10px 0 2px; }
+  a { color:var(--accent); }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:0 20px 40px; }
+  @media (max-width:600px) { main { padding:22px 18px; margin:16px 10px 36px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Mountaine</div>
+  <h1>Support</h1>
+  <p>We’re here to help.</p>
+</header>
+
+<main>
+  <div class="contact">
+    <p>Questions, bug reports, or feedback? Email us and we’ll get back to you within 2 business days.</p>
+    <a class="button" href="mailto:privacy@mountaine.blue?subject=Mountaine%20Support">Email Support</a>
+    <p style="margin-top:10px;color:var(--muted);font-size:15px;">privacy@mountaine.blue</p>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>How do I connect my heart rate monitor?</summary>
+    <p>Make sure Bluetooth is on and your monitor or watch is awake. Open Mountaine, allow heart rate (and Apple Health or Health Connect) access when asked, then start a session. If you denied access earlier, turn it back on in your phone’s Settings or Health app.</p>
+  </details>
+
+  <details>
+    <summary>How is my rest time calculated?</summary>
+    <p>Mountaine looks at how long you spent in each heart rate zone during an attempt and how quickly your heart rate drops afterward, then recommends a rest time. Estimates are for general fitness only and are not medical advice.</p>
+  </details>
+
+  <details>
+    <summary>My heart rate readings look wrong.</summary>
+    <p>Check that your strap or watch fits snugly and the sensor is clean. Chest straps are usually more accurate than wrist devices during climbing. You can also update your age or maximum heart rate in your profile so your zones are calculated correctly.</p>
+  </details>
+
+  <details>
+    <summary>How do I delete my account?</summary>
+    <ol>
+      <li>Open Mountaine and go to <strong>Settings</strong>.</li>
+      <li>Tap <strong>Delete Account</strong> and confirm.</li>
+    </ol>
+    <p>You can also email <a href="mailto:privacy@mountaine.blue?subject=Account%20Deletion%20Request">privacy@mountaine.blue</a> with the subject “Account Deletion Request” from the email on your account. <strong>Deletion is permanent and cannot be undone.</strong> See our <a href="/privacy/#deletion">Privacy Policy</a> for details.</p>
+  </details>
+
+  <details>
+    <summary>How do I cancel or get a refund?</summary>
+    <p>Purchases and subscriptions are handled by the App Store or Google Play. To cancel or request a refund, use your Apple ID or Google Play account settings.</p>
+  </details>
+
+  <h2>Privacy</h2>
+  <p>Read how we handle your data in our <a href="/privacy/">Privacy Policy</a>.</p>
+</main>
+
+<footer>© 2026 Mountaine · <a href="/">Home</a> · <a href="/privacy/">Privacy</a></footer>
+</body>
+</html>
